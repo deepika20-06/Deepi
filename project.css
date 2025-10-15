@@ -1,0 +1,28 @@
+.post{
+    font-size: medium;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+.content{
+    border: 8px solid plum;
+    width: 900px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:nowrap;
+    flex-direction:row;
+    margin-left: 230px;
+}
+.A{
+    text-align: center;
+    background-color: rgb(192, 105, 105);
+}
+.B{
+    text-align: center;
+}
+@media(max-width:700px){
+    div{
+        flex-direction: column;
+    }
+}
